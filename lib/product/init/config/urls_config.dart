@@ -17,7 +17,7 @@ final class ApiDataSourceUrl extends BaseUrlConfig {
   const ApiDataSourceUrl()
     : super(
         prodUrl: '',
-        devUrl: 'https://bf1712708bc1.ngrok-free.app',
+        devUrl: 'https://c489b10b2fe3.ngrok-free.app',
         stageUrl: '',
       );
 }
