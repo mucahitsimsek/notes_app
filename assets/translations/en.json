@@ -1,0 +1,50 @@
+{
+  "hello": "Hello",
+  "welcome": "Welcome",
+  "termsAndPrivacyText": "By continuing, you agree to our &&Terms of Service&& and &&Privacy Policy.&&",
+  "onboarding": {
+    "title": "Save and Share Notes",
+    "createAccountButton": "Create Account",
+    "haveAccount": "Already have an account? &&Login&&"
+  },
+  "login": {
+    "loginAppBarTitle": "Login",
+    "emailHintText": "Email",
+    "passwordHintText": "Password",
+    "forgotPassword": "Forgot Password?",
+    "loginButton": "Login"
+  },
+  "register": {
+    "registerAppBarTitle": "Create Account",
+    "username": "Username",
+    "emailHintText": "Email",
+    "passwordHintText": "Password",
+    "confirmPasswordHintText": "Confirm Password",
+    "registerButton": "Create Account"
+  },
+  "validators": {
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email address",
+    "usernameRequired": "Username is required",
+    "usernameInvalid": "Username must be 3-20 characters and can only contain letters, numbers, underscores or dots",
+    "passwordRequired": "Password is required",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "passwordMissingLowercase": "Password must contain at least one lowercase letter",
+    "passwordMissingUppercase": "Password must contain at least one uppercase letter",
+    "passwordMissingDigit": "Password must contain at least one number",
+    "passwordMissingSpecial": "Password must contain at least one special character",
+    "confirmPasswordRequired": "Confirm Password is required",
+    "confirmPasswordMismatch": "Passwords do not match"
+  },
+  "category" : {
+    "work" : "Work",
+    "others" : "Others",
+    "personal" : "Personal",
+    "academic" : "Academic"
+  },
+  "home": {
+    "files" : "Files",
+    "notesDescription" : "Organize your notes by category for easier access!",
+    "totalNoteCountDescription" : "There are {} files in total 📂"
+  }
+}

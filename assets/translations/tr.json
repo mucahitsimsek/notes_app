@@ -1,0 +1,50 @@
+{
+  "hello": "Merhaba",
+  "welcome": "Hoş Geldiniz",
+  "onboarding": {
+    "title": "Notlarını Kaydet ve Paylaş",
+    "createAccountButton": "Hesap Oluştur",
+    "haveAccount": "Zaten bir hesabın var mı? &&Giriş Yap&&"
+  },
+  "login": {
+    "loginAppBarTitle": "Giriş Yap",
+    "emailHintText": "E-posta",
+    "passwordHintText": "Şifre",
+    "forgotPassword": "Şifremi Unuttum?",
+    "loginButton": "Giriş Yap",
+    "termsAndPrivacyText": "Devam ederek, &&Hizmet Şartlarımızı&& ve &&Gizlilik Politikamızı&& kabul etmiş olursunuz."
+  },
+  "register": {
+    "registerAppBarTitle": "Hesap Oluştur",
+    "username": "Kullanıcı Adı",
+    "emailHintText": "E-posta",
+    "passwordHintText": "Şifre",
+    "confirmPasswordHintText": "Şifreyi Onayla",
+    "registerButton": "Hesap Oluştur"
+  },
+  "validators": {
+    "emailRequired": "E-posta gerekli",
+    "emailInvalid": "Geçersiz e-posta adresi",
+    "usernameRequired": "Kullanıcı adı gerekli",
+    "usernameInvalid": "Kullanıcı adı 3-20 karakter olmalı ve yalnızca harf, rakam, alt çizgi veya nokta içerebilir",
+    "passwordRequired": "Şifre gerekli",
+    "passwordTooShort": "Şifre en az 8 karakter olmalı",
+    "passwordMissingLowercase": "Şifre en az bir küçük harf içermeli",
+    "passwordMissingUppercase": "Şifre en az bir büyük harf içermeli",
+    "passwordMissingDigit": "Şifre en az bir rakam içermeli",
+    "passwordMissingSpecial": "Şifre en az bir özel karakter içermeli",
+    "confirmPasswordRequired": "Şifre tekrarı gerekli",
+    "confirmPasswordMismatch": "Şifreler eşleşmiyor"
+  },
+  "category" : {
+    "work" : "Çalışma",
+    "others" : "Diğer",
+    "personal" : "Kişisel",
+    "academic" : "Akademik"
+  },
+  "home": {
+    "files" : "Dosya",
+    "notesDescription" : "Notlarını kategorilere göre düzenle, daha kolay bul!",
+    "totalNoteCountDescription" : "Toplam {} dosyan var 📂"
+  }
+}
