@@ -16,6 +16,7 @@ This project is a **Flutter**-based note-taking application. It is built based o
 ---
 
 ## Project Structure
+```bash
 lib/
 ├── feature/
 │   └── ... (UI and ViewModel structures)
@@ -28,7 +29,7 @@ lib/
 │   └── utils/               # Mapper, mixin, helper, constants
 ├── bootstrap.dart           # App initialization and dependency injection
 └── main.dart                # Application entry point
-
+```
 
 - **feature/**: Contains UI screens, ViewModels, and state management.  
 - **product/**: Business layer, data models, repositories, and helper classes.  
